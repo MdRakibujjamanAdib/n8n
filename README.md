@@ -1,1 +1,1 @@
-# n8n
+# Ai info – n8n workflow host
